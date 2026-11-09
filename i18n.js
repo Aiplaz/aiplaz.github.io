@@ -12,7 +12,7 @@
     en: {
       'title.home': 'Aiplaz · Small mobile games', 'title.game': 'Tumble Jar · Merge the balls, keep the water down', 'title.test': 'Join the test · Tumble Jar',
       'nav.support': 'Support', 'nav.privacy': 'Privacy', 'ft.privacy': 'Privacy policy', 'ft.delete': 'Delete your data', 'ft.made': 'Tumble Jar is made by', 'ft.contact': 'Contact:',
-      'badge.testing': 'In testing on Google Play', 'btn.join': 'Join the test', 'btn.about': 'About the game',
+      'badge.testing': 'In testing on Google Play', 'btn.join': 'Join the test', 'btn.about': 'About the game', 'badge.live': 'Free on Google Play', 'btn.play': 'Get it on Google Play',
       'home.tagline': 'We make small mobile games: quick to learn, made with care.', 'home.games': 'Our games', 'home.community': 'Community', 'home.discord': 'Chat with us, share your best scores and tell us what to make next.', 'btn.discord': 'Join our Discord',
       'home.tj': 'A physics merge game: throw numbered balls into a jar, merge equal ones and keep the rising water down.',
       'home.ft': 'A seesaw acrobat game: launch the troupe off an old seesaw, pop the balloons and keep the show going.',
@@ -45,7 +45,7 @@
     ro: {
       'title.home': 'Aiplaz · Jocuri mici pentru mobil', 'title.game': 'Tumble Jar · Unește bilele, ține apa jos', 'title.test': 'Intră în test · Tumble Jar',
       'nav.support': 'Asistență', 'nav.privacy': 'Confidențialitate', 'ft.privacy': 'Politica de confidențialitate', 'ft.delete': 'Șterge-ți datele', 'ft.made': 'Tumble Jar e făcut de', 'ft.contact': 'Contact:',
-      'badge.testing': 'În testare pe Google Play', 'btn.join': 'Intră în test', 'btn.about': 'Despre joc',
+      'badge.testing': 'În testare pe Google Play', 'btn.join': 'Intră în test', 'btn.about': 'Despre joc', 'badge.live': 'Gratuit pe Google Play', 'btn.play': 'Descarcă de pe Google Play',
       'home.tagline': 'Facem jocuri mici pentru mobil: ușor de învățat, făcute cu grijă.', 'home.games': 'Jocurile noastre', 'home.community': 'Comunitate', 'home.discord': 'Vorbește cu noi, arată-ne cele mai bune scoruri și spune-ne ce să facem mai departe.', 'btn.discord': 'Intră pe Discord',
       'home.tj': 'Un joc de unit bile cu fizică: arunci bile cu numere într-un borcan, le unești pe cele egale și ții jos apa care crește.',
       'home.ft': 'Un joc cu acrobați pe balansoar: aruncă trupa de pe un balansoar vechi, sparge baloanele și ține spectacolul în viață.',
@@ -78,7 +78,7 @@
     de: {
       'title.home': 'Aiplaz · Kleine Handyspiele', 'title.game': 'Tumble Jar · Verbinde die Kugeln, halt das Wasser unten', 'title.test': 'Mach beim Test mit · Tumble Jar',
       'nav.support': 'Hilfe', 'nav.privacy': 'Datenschutz', 'ft.privacy': 'Datenschutzerklärung', 'ft.delete': 'Daten löschen', 'ft.made': 'Tumble Jar ist von', 'ft.contact': 'Kontakt:',
-      'badge.testing': 'Im Test auf Google Play', 'btn.join': 'Beim Test mitmachen', 'btn.about': 'Über das Spiel',
+      'badge.testing': 'Im Test auf Google Play', 'btn.join': 'Beim Test mitmachen', 'btn.about': 'Über das Spiel', 'badge.live': 'Kostenlos bei Google Play', 'btn.play': 'Jetzt bei Google Play',
       'home.tagline': 'Wir machen kleine Handyspiele: schnell gelernt, mit Liebe gemacht.', 'home.games': 'Unsere Spiele', 'home.community': 'Community', 'home.discord': 'Schreib mit uns, zeig deine besten Punktzahlen und sag uns, was wir als Nächstes machen sollen.', 'btn.discord': 'Unserem Discord beitreten',
       'home.tj': 'Ein Physik-Merge-Spiel: Wirf Zahlenkugeln in ein Glas, verbinde gleiche und halt das steigende Wasser unten.',
       'home.ft': 'Ein Wippen-Akrobatik-Spiel: Schleudere die Truppe von einer alten Wippe, lass die Ballons platzen und halt die Show am Laufen.',
@@ -111,7 +111,7 @@
     es: {
       'title.home': 'Aiplaz · Juegos pequeños para móvil', 'title.game': 'Tumble Jar · Une las bolas, mantén el agua a raya', 'title.test': 'Únete a la prueba · Tumble Jar',
       'nav.support': 'Ayuda', 'nav.privacy': 'Privacidad', 'ft.privacy': 'Política de privacidad', 'ft.delete': 'Eliminar tus datos', 'ft.made': 'Tumble Jar es de', 'ft.contact': 'Contacto:',
-      'badge.testing': 'En pruebas en Google Play', 'btn.join': 'Únete a la prueba', 'btn.about': 'Sobre el juego',
+      'badge.testing': 'En pruebas en Google Play', 'btn.join': 'Únete a la prueba', 'btn.about': 'Sobre el juego', 'badge.live': 'Gratis en Google Play', 'btn.play': 'Disponible en Google Play',
       'home.tagline': 'Hacemos juegos pequeños para móvil: fáciles de aprender, hechos con cariño.', 'home.games': 'Nuestros juegos', 'home.community': 'Comunidad', 'home.discord': 'Habla con nosotros, comparte tus mejores puntuaciones y dinos qué hacer después.', 'btn.discord': 'Únete a nuestro Discord',
       'home.tj': 'Un juego de fusionar con física: lanza bolas numeradas a un tarro, une las iguales y mantén a raya el agua que sube.',
       'home.ft': 'Un juego de acróbatas en balancín: lanza a la troupe desde un viejo balancín, revienta los globos y que siga el espectáculo.',
@@ -144,7 +144,7 @@
     fr: {
       'title.home': 'Aiplaz · Petits jeux mobiles', 'title.game': 'Tumble Jar · Fusionne les billes, garde l’eau basse', 'title.test': 'Rejoins le test · Tumble Jar',
       'nav.support': 'Aide', 'nav.privacy': 'Confidentialité', 'ft.privacy': 'Politique de confidentialité', 'ft.delete': 'Supprimer tes données', 'ft.made': 'Tumble Jar est créé par', 'ft.contact': 'Contact :',
-      'badge.testing': 'En test sur Google Play', 'btn.join': 'Rejoindre le test', 'btn.about': 'À propos du jeu',
+      'badge.testing': 'En test sur Google Play', 'btn.join': 'Rejoindre le test', 'btn.about': 'À propos du jeu', 'badge.live': 'Gratuit sur Google Play', 'btn.play': 'Disponible sur Google Play',
       'home.tagline': 'Nous faisons de petits jeux mobiles : vite appris, faits avec soin.', 'home.games': 'Nos jeux', 'home.community': 'Communauté', 'home.discord': 'Discutez avec nous, partagez vos meilleurs scores et dites-nous quoi créer ensuite.', 'btn.discord': 'Rejoindre notre Discord',
       'home.tj': 'Un jeu de fusion avec physique : lance des billes numérotées dans un bocal, fusionne celles qui sont égales et garde l’eau qui monte au plus bas.',
       'home.ft': 'Un jeu d’acrobates sur bascule : propulse la troupe depuis une vieille bascule, éclate les ballons et fais durer le spectacle.',
@@ -177,7 +177,7 @@
     it: {
       'title.home': 'Aiplaz · Piccoli giochi per smartphone', 'title.game': 'Tumble Jar · Unisci le palline, tieni bassa l’acqua', 'title.test': 'Partecipa al test · Tumble Jar',
       'nav.support': 'Assistenza', 'nav.privacy': 'Privacy', 'ft.privacy': 'Informativa sulla privacy', 'ft.delete': 'Elimina i tuoi dati', 'ft.made': 'Tumble Jar è fatto da', 'ft.contact': 'Contatti:',
-      'badge.testing': 'In test su Google Play', 'btn.join': 'Partecipa al test', 'btn.about': 'Il gioco',
+      'badge.testing': 'In test su Google Play', 'btn.join': 'Partecipa al test', 'btn.about': 'Il gioco', 'badge.live': 'Gratis su Google Play', 'btn.play': 'Disponibile su Google Play',
       'home.tagline': 'Facciamo piccoli giochi per smartphone: facili da imparare, fatti con cura.', 'home.games': 'I nostri giochi', 'home.community': 'Community', 'home.discord': 'Parla con noi, condividi i tuoi punteggi migliori e dicci cosa creare dopo.', 'btn.discord': 'Unisciti al nostro Discord',
       'home.tj': 'Un gioco di fusione con la fisica: lancia palline numerate in un barattolo, unisci quelle uguali e tieni bassa l’acqua che sale.',
       'home.ft': 'Un gioco di acrobati sull’altalena: lancia la compagnia da una vecchia altalena, fai scoppiare i palloncini e tieni vivo lo spettacolo.',
@@ -210,7 +210,7 @@
     'pt-BR': {
       'title.home': 'Aiplaz · Jogos pequenos para celular', 'title.game': 'Tumble Jar · Junte as bolas, mantenha a água baixa', 'title.test': 'Participe do teste · Tumble Jar',
       'nav.support': 'Suporte', 'nav.privacy': 'Privacidade', 'ft.privacy': 'Política de privacidade', 'ft.delete': 'Excluir seus dados', 'ft.made': 'Tumble Jar é feito pela', 'ft.contact': 'Contato:',
-      'badge.testing': 'Em teste no Google Play', 'btn.join': 'Participar do teste', 'btn.about': 'Sobre o jogo',
+      'badge.testing': 'Em teste no Google Play', 'btn.join': 'Participar do teste', 'btn.about': 'Sobre o jogo', 'badge.live': 'Grátis no Google Play', 'btn.play': 'Disponível no Google Play',
       'home.tagline': 'Fazemos jogos pequenos para celular: fáceis de aprender, feitos com carinho.', 'home.games': 'Nossos jogos', 'home.community': 'Comunidade', 'home.discord': 'Converse com a gente, mostre suas melhores pontuações e diga o que devemos criar depois.', 'btn.discord': 'Entrar no nosso Discord',
       'home.tj': 'Um jogo de juntar com física: jogue bolas numeradas num pote, junte as iguais e mantenha baixa a água que sobe.',
       'home.ft': 'Um jogo de acrobatas na gangorra: lance a trupe de uma gangorra velha, estoure os balões e mantenha o show.',
@@ -243,7 +243,7 @@
     ru: {
       'title.home': 'Aiplaz · Небольшие мобильные игры', 'title.game': 'Tumble Jar · Соединяй шарики, не дай воде подняться', 'title.test': 'Присоединяйся к тесту · Tumble Jar',
       'nav.support': 'Поддержка', 'nav.privacy': 'Конфиденциальность', 'ft.privacy': 'Политика конфиденциальности', 'ft.delete': 'Удалить данные', 'ft.made': 'Tumble Jar делает', 'ft.contact': 'Контакт:',
-      'badge.testing': 'Тестируется в Google Play', 'btn.join': 'Участвовать в тесте', 'btn.about': 'Об игре',
+      'badge.testing': 'Тестируется в Google Play', 'btn.join': 'Участвовать в тесте', 'btn.about': 'Об игре', 'badge.live': 'Бесплатно в Google Play', 'btn.play': 'Доступно в Google Play',
       'home.tagline': 'Мы делаем небольшие мобильные игры: их легко освоить, и сделаны они с душой.', 'home.games': 'Наши игры', 'home.community': 'Сообщество', 'home.discord': 'Общайтесь с нами, делитесь рекордами и подскажите, что нам сделать дальше.', 'btn.discord': 'Наш Discord',
       'home.tj': 'Физическая игра на слияние: бросай шарики с числами в банку, соединяй одинаковые и не дай воде подняться.',
       'home.ft': 'Игра про акробатов на качелях: запускай труппу со старых качелей, лопай шарики и не дай шоу остановиться.',
@@ -276,7 +276,7 @@
     uk: {
       'title.home': 'Aiplaz · Невеликі мобільні ігри', 'title.game': 'Tumble Jar · З’єднуй кульки, не дай воді піднятися', 'title.test': 'Долучайся до тесту · Tumble Jar',
       'nav.support': 'Підтримка', 'nav.privacy': 'Конфіденційність', 'ft.privacy': 'Політика конфіденційності', 'ft.delete': 'Видалити дані', 'ft.made': 'Tumble Jar створює', 'ft.contact': 'Контакт:',
-      'badge.testing': 'Тестується в Google Play', 'btn.join': 'Долучитися до тесту', 'btn.about': 'Про гру',
+      'badge.testing': 'Тестується в Google Play', 'btn.join': 'Долучитися до тесту', 'btn.about': 'Про гру', 'badge.live': 'Безкоштовно в Google Play', 'btn.play': 'Завантажте з Google Play',
       'home.tagline': 'Ми робимо невеликі мобільні ігри: їх легко опанувати, і зроблені вони з любов’ю.', 'home.games': 'Наші ігри', 'home.community': 'Спільнота', 'home.discord': 'Спілкуйтеся з нами, діліться рекордами й підкажіть, що нам зробити далі.', 'btn.discord': 'Наш Discord',
       'home.tj': 'Фізична гра на злиття: кидай кульки з числами в банку, з’єднуй однакові й не дай воді піднятися.',
       'home.ft': 'Гра про акробатів на гойдалці: запускай трупу зі старої гойдалки, лопай кульки й не дай шоу зупинитися.',
@@ -309,7 +309,7 @@
     tr: {
       'title.home': 'Aiplaz · Küçük mobil oyunlar', 'title.game': 'Tumble Jar · Topları birleştir, suyu aşağıda tut', 'title.test': 'Teste katıl · Tumble Jar',
       'nav.support': 'Destek', 'nav.privacy': 'Gizlilik', 'ft.privacy': 'Gizlilik politikası', 'ft.delete': 'Verilerini sil', 'ft.made': 'Tumble Jar’ı yapan:', 'ft.contact': 'İletişim:',
-      'badge.testing': 'Google Play’de testte', 'btn.join': 'Teste katıl', 'btn.about': 'Oyun hakkında',
+      'badge.testing': 'Google Play’de testte', 'btn.join': 'Teste katıl', 'btn.about': 'Oyun hakkında', 'badge.live': 'Google Play’de ücretsiz', 'btn.play': 'Google Play’den indir',
       'home.tagline': 'Küçük mobil oyunlar yapıyoruz: öğrenmesi kolay, özenle yapılmış.', 'home.games': 'Oyunlarımız', 'home.community': 'Topluluk', 'home.discord': 'Bizimle sohbet et, en iyi skorlarını paylaş ve sıradaki oyunu bize söyle.', 'btn.discord': 'Discord sunucumuza katıl',
       'home.tj': 'Fizikli bir birleştirme oyunu: numaralı topları bir kavanoza at, aynı olanları birleştir ve yükselen suyu aşağıda tut.',
       'home.ft': 'Tahterevalli akrobat oyunu: ekibi eski bir tahterevalliden fırlat, balonları patlat ve gösteriyi sürdür.',
@@ -342,7 +342,7 @@
     ja: {
       'title.home': 'Aiplaz · 小さなモバイルゲーム', 'title.game': 'Tumble Jar · ボールを合体、水位をおさえよう', 'title.test': 'テストに参加 · Tumble Jar',
       'nav.support': 'サポート', 'nav.privacy': 'プライバシー', 'ft.privacy': 'プライバシーポリシー', 'ft.delete': 'データの削除', 'ft.made': 'Tumble Jar の制作:', 'ft.contact': 'お問い合わせ:',
-      'badge.testing': 'Google Play でテスト中', 'btn.join': 'テストに参加', 'btn.about': 'ゲームについて',
+      'badge.testing': 'Google Play でテスト中', 'btn.join': 'テストに参加', 'btn.about': 'ゲームについて', 'badge.live': 'Google Play で無料', 'btn.play': 'Google Play で手に入れよう',
       'home.tagline': 'すぐに覚えられて、ていねいに作った小さなモバイルゲームを作っています。', 'home.games': 'ゲーム一覧', 'home.community': 'コミュニティ', 'home.discord': '私たちと話したり、ハイスコアを見せたり、次に作ってほしいものを教えてください。', 'btn.discord': 'Discord に参加',
       'home.tj': '物理演算の合体ゲーム。数字のボールをビンに投げて同じ数字を合体させ、上がってくる水をおさえよう。',
       'home.ft': 'シーソーの曲芸ゲーム：古いシーソーで一座を飛ばし、風船を割って、ショーを続けよう。',
@@ -375,7 +375,7 @@
     ko: {
       'title.home': 'Aiplaz · 작은 모바일 게임', 'title.game': 'Tumble Jar · 공을 합치고, 물을 막아요', 'title.test': '테스트 참여 · Tumble Jar',
       'nav.support': '지원', 'nav.privacy': '개인정보', 'ft.privacy': '개인정보처리방침', 'ft.delete': '데이터 삭제', 'ft.made': 'Tumble Jar 제작:', 'ft.contact': '문의:',
-      'badge.testing': 'Google Play에서 테스트 중', 'btn.join': '테스트 참여', 'btn.about': '게임 소개',
+      'badge.testing': 'Google Play에서 테스트 중', 'btn.join': '테스트 참여', 'btn.about': '게임 소개', 'badge.live': 'Google Play에서 무료', 'btn.play': 'Google Play에서 다운로드',
       'home.tagline': '배우기 쉽고 정성껏 만든 작은 모바일 게임을 만듭니다.', 'home.games': '우리 게임', 'home.community': '커뮤니티', 'home.discord': '저희와 이야기하고, 최고 점수를 공유하고, 다음에 만들 게임을 알려 주세요.', 'btn.discord': 'Discord 참여하기',
       'home.tj': '물리 합치기 게임: 숫자 공을 병에 던져 같은 공을 합치고, 차오르는 물을 막아요.',
       'home.ft': '시소 곡예 게임: 낡은 시소로 곡예단을 날려 풍선을 터뜨리고 쇼를 이어가세요.',
@@ -408,7 +408,7 @@
     'zh-Hans': {
       'title.home': 'Aiplaz · 小巧的手机游戏', 'title.game': 'Tumble Jar · 合成小球，压住水位', 'title.test': '参加测试 · Tumble Jar',
       'nav.support': '支持', 'nav.privacy': '隐私', 'ft.privacy': '隐私政策', 'ft.delete': '删除你的数据', 'ft.made': 'Tumble Jar 出品方：', 'ft.contact': '联系：',
-      'badge.testing': '正在 Google Play 测试', 'btn.join': '参加测试', 'btn.about': '关于游戏',
+      'badge.testing': '正在 Google Play 测试', 'btn.join': '参加测试', 'btn.about': '关于游戏', 'badge.live': 'Google Play 免费下载', 'btn.play': '前往 Google Play 下载',
       'home.tagline': '我们制作小巧的手机游戏：上手快，用心做。', 'home.games': '我们的游戏', 'home.community': '社区', 'home.discord': '和我们聊天，分享你的最高分，告诉我们接下来做什么。', 'btn.discord': '加入我们的 Discord',
       'home.tj': '一款物理合成游戏：把数字球扔进罐子，合成相同的球，压住不断上涨的水位。',
       'home.ft': '跷跷板杂技游戏：用旧跷跷板把剧团弹上天，戳破气球，让表演继续。',
