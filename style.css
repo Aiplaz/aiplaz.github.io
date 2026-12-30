@@ -2,7 +2,7 @@
    The page itself is quiet: cool lilac-grey paper, deep indigo ink, Baloo 2 (the games' in-game font) for
    display and Figtree for reading. Each game brings its own world as a full-width band in its colour with one
    small shape from the game: Tumble Jar's water line, Flip Troupe's bunting, Tiny Voyager's stars, Rinkloop's
-   skate loop, Blind Wings' echo. The sun yellow of the merge balls and the bunting is the one action colour ("Join the test").
+   skate loop, Blind Wings' echo, Dawnflip's meadow, Thudgoat's stones, Lidclack's shelf. The sun yellow of the merge balls and the bunting is the one action colour ("Join the test").
    Motion: on the home page the game icons drop into their bands once; each game page has a short muted gameplay
    video with a pause button. With reduced motion neither moves on its own (the video waits on its poster). */
 :root {
@@ -91,6 +91,39 @@
   --badge-bg: rgba(255, 255, 255, 0.12);
   --badge-ink: #ffffff;
 }
+/* Dawnflip: the meadow, half day and half night */
+.w-df {
+  --world: #2b7650;
+  --world-ink: #ffffff;
+  --world-ink-2: #dcf5e4;
+  --world-soft: #e2f2e8;
+  --world-line: #a4d3b7;
+  --world-focus: #ffc531;
+  --badge-bg: rgba(255, 255, 255, 0.14);
+  --badge-ink: #ffffff;
+}
+/* Thudgoat: the red evening sky over the tower of stones */
+.w-tg {
+  --world: #a53a5a;
+  --world-ink: #ffffff;
+  --world-ink-2: #ffe3e6;
+  --world-soft: #f8e6ea;
+  --world-line: #e2b1bd;
+  --world-focus: #ffc531;
+  --badge-bg: rgba(255, 255, 255, 0.15);
+  --badge-ink: #ffffff;
+}
+/* Lidclack: the wooden shelf in the night closet */
+.w-lc {
+  --world: #5b3826;
+  --world-ink: #ffffff;
+  --world-ink-2: #f6e2d3;
+  --world-soft: #f3eae3;
+  --world-line: #d5bcab;
+  --world-focus: #ffc531;
+  --badge-bg: rgba(255, 255, 255, 0.13);
+  --badge-ink: #ffffff;
+}
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #15132b;
@@ -140,6 +173,21 @@
     --world: #06050b;
     --world-soft: #10191e;
     --world-line: #284b53;
+  }
+  .w-df {
+    --world: #1d5a3b;
+    --world-soft: #15291f;
+    --world-line: #2f6347;
+  }
+  .w-tg {
+    --world: #842a47;
+    --world-soft: #331b28;
+    --world-line: #743c50;
+  }
+  .w-lc {
+    --world: #472a1b;
+    --world-soft: #2b2020;
+    --world-line: #6a4a39;
   }
 }
 
@@ -530,7 +578,94 @@ li::marker {
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 80'%3E%3Cdefs%3E%3ClinearGradient id='s' gradientUnits='userSpaceOnUse' x1='0' x2='620'%3E%3Cstop offset='0' stop-color='%23a5effa' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23a5effa'/%3E%3C/linearGradient%3E%3CradialGradient id='r'%3E%3Cstop offset='0' stop-color='%23ff4632' stop-opacity='.5'/%3E%3Cstop offset='1' stop-color='%23ff4632' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cg fill='none' stroke='url(%23s)' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M0 74L70 70L120 75L190 68L250 73L320 66L380 72L440 64L500 71L560 63L612 70L650 60L676 46L694 64L744 69L800 63L850 70L892 57L912 34L930 58L966 67L1000 63' stroke-width='7' opacity='.22'/%3E%3Cpath d='M0 74L70 70L120 75L190 68L250 73L320 66L380 72L440 64L500 71L560 63L612 70L650 60L676 46L694 64L744 69L800 63L850 70L892 57L912 34L930 58L966 67L1000 63' stroke-width='1.8' opacity='.9'/%3E%3C/g%3E%3Cg fill='none' stroke='%23a5effa'%3E%3Ccircle cx='826' cy='36' r='24' stroke-width='1.6' opacity='.75'/%3E%3Ccircle cx='826' cy='36' r='34' stroke-width='1.2' opacity='.3'/%3E%3C/g%3E%3Ccircle cx='826' cy='36' r='18' fill='url(%23r)'/%3E%3Cg fill='none' stroke='%23ff5b46'%3E%3Ccircle cx='826' cy='36' r='6.5' stroke-width='1.5'/%3E%3Ccircle cx='826' cy='36' r='11.5' stroke-width='1.2' opacity='.5'/%3E%3C/g%3E%3Ccircle cx='826' cy='36' r='2.3' fill='%23ff8a70'/%3E%3Ccircle cx='716' cy='44' r='13' fill='url(%23r)'/%3E%3Ccircle cx='733' cy='44' r='13' fill='url(%23r)'/%3E%3Cg transform='translate(716 44) rotate(12)'%3E%3Cpath d='M-5.5 0Q0-4.6 5.5 0Q0 4.6-5.5 0Z' fill='%23ff6a3d'/%3E%3Cpath d='M0-2.3v4.6' stroke='%231a0503' stroke-width='1.3' stroke-linecap='round'/%3E%3C/g%3E%3Cg transform='translate(733 44) rotate(-12)'%3E%3Cpath d='M-5.5 0Q0-4.6 5.5 0Q0 4.6-5.5 0Z' fill='%23ff6a3d'/%3E%3Cpath d='M0-2.3v4.6' stroke='%231a0503' stroke-width='1.3' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 1000px 80px no-repeat;
 }
 
+/* Dawnflip: a hill along the bottom edge with a trail, under a sun that is half moon */
+.band.w-df .band-in,
+.band.w-lc .band-in {
+  padding-bottom: 98px;
+}
+.band.w-df::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: max(100%, 1000px);
+  height: 90px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 90'%3E%3Cpath d='M0 78Q160 58 330 70T640 60T1000 66V90H0Z' fill='%23164a2f'/%3E%3Cpath d='M898 50A24 24 0 0 0 898 2Z' transform='rotate(180 898 26)' fill='%23ffd349'/%3E%3Cpath d='M898 2A24 24 0 0 1 898 50Z' fill='%23e3e8ff'/%3E%3Ccircle cx='908' cy='19' r='3.6' fill='%23b9c3ee'/%3E%3Ccircle cx='912' cy='33' r='2.6' fill='%23b9c3ee'/%3E%3Cpath d='M866 26h-9M870 12l-7-5M870 40l-7 5' stroke='%23ffd349' stroke-width='3.4' stroke-linecap='round'/%3E%3Cpath d='M940 12l1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5zM962 34l1.1 3 3 1.1-3 1.1-1.1 3-1.1-3-3-1.1 3-1.1z' fill='%23fff'/%3E%3Cpath d='M734 62.5Q716 70 742 76Q766 82 728 90H776Q798 81 766 74Q738 68 744 62Z' fill='%23f1dba6'/%3E%3Cpath d='M640 62q6-9 12 0M668 61q5-7 10 0M806 63q6-9 12 0' fill='none' stroke='%233f9a63' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") 100% 0 / 1000px 90px no-repeat, linear-gradient(#164a2f, #164a2f) 0 100% / calc(100% - 999px) 12px no-repeat;
+}
+/* Thudgoat: the stones that were thrown, stacked along the bottom edge */
+.band.w-tg .band-in {
+  padding-bottom: 88px;
+}
+.band.w-tg::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 54px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 54'%3E%3Crect y='10' width='240' height='44' fill='%235a2140'/%3E%3Crect x='2' y='11' width='66' height='20' rx='5' fill='%23d99a6c'/%3E%3Crect x='71' y='11' width='46' height='20' rx='5' fill='%23e5ae80'/%3E%3Crect x='120' y='11' width='72' height='20' rx='5' fill='%23c98457'/%3E%3Crect x='195' y='11' width='43' height='20' rx='5' fill='%23d99a6c'/%3E%3Crect x='-20' y='34' width='58' height='20' rx='5' fill='%23e5ae80'/%3E%3Crect x='41' y='34' width='74' height='20' rx='5' fill='%23c98457'/%3E%3Crect x='118' y='34' width='48' height='20' rx='5' fill='%23d99a6c'/%3E%3Crect x='169' y='34' width='48' height='20' rx='5' fill='%23c98457'/%3E%3Crect x='220' y='34' width='58' height='20' rx='5' fill='%23e5ae80'/%3E%3Cpath d='M10 14V10Q13 4 18 8Q22 1 28 7Q33 3 37 8Q42 5 44 10V14Q41 20 38 14Q34 22 30 14Q26 19 22 14Q17 21 14 14Z' fill='%235fae4e'/%3E%3Cpath d='M130 14V10Q134 4 140 8Q146 2 152 8Q157 5 160 10V14Q156 20 152 14Q147 21 143 14Q138 19 135 14Z' fill='%235fae4e'/%3E%3C/svg%3E") 0 0 / 240px 54px repeat-x;
+}
+/* Lidclack: boxes in boxes on a shelf along the bottom edge */
+.band.w-lc::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 90px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 76'%3E%3Crect x='800' y='14' width='104' height='59' fill='%231d3f73'/%3E%3Cpath d='M800 14V73H904V14' fill='none' stroke='%234b93e6' stroke-width='6' stroke-linejoin='round'/%3E%3Crect x='815' y='27' width='74' height='43' fill='%231c4a2c'/%3E%3Cpath d='M815 27V70H889V27' fill='none' stroke='%234fae63' stroke-width='6' stroke-linejoin='round'/%3E%3Crect x='830' y='40' width='44' height='27' fill='%236d3a14'/%3E%3Cpath d='M830 40V67H874V40' fill='none' stroke='%23ee9440' stroke-width='6' stroke-linejoin='round'/%3E%3Crect x='843' y='47' width='18' height='17' rx='1.5' fill='%23e0413c'/%3E%3Cpath d='M852 47v17M843 54h18' stroke='%23fff1d6' stroke-width='3'/%3E%3Cpath d='M852 47q-7-8-8-2 0 3 8 2 8 1 8-2-1-6-8 2z' fill='%23fff1d6'/%3E%3Cpath d='M796 6L908-2' stroke='%237fb6f3' stroke-width='6' stroke-linecap='round' transform='translate(0 4)'/%3E%3Crect x='930' y='43' width='40' height='30' fill='%236d3a14'/%3E%3Cpath d='M930 43V73H970V43' fill='none' stroke='%23ee9440' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E") 100% 0 / 1000px 76px no-repeat, linear-gradient(#a8703f 0 5px, #7d4d29 5px) 0 100% / 100% 14px no-repeat;
+}
+
 /* Home */
+.intro h2 {
+  margin-top: 28px;
+}
+/* Every game at a glance: an icon jumps to the game's band */
+.shelf {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px 10px;
+  margin: 14px 0 0;
+  padding: 0;
+}
+.shelf li {
+  margin: 0;
+}
+.shelf a {
+  display: block;
+  color: var(--ink);
+  text-align: center;
+  text-decoration: none;
+  font: 600 14px/1.25 var(--sans);
+}
+.shelf a:hover {
+  text-decoration: underline;
+}
+.shelf img {
+  display: block;
+  width: min(100%, 72px);
+  height: auto;
+  margin: 0 auto 8px;
+  border-radius: 24%;
+  box-shadow: 0 0 0 1px var(--line), 0 10px 16px -10px rgba(16, 12, 52, 0.55);
+}
+.home .game-name {
+  scroll-margin-top: 72px;
+}
+@media (min-width: 640px) {
+  .shelf {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+  .shelf img {
+    width: min(100%, 80px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
 .intro {
   padding-top: 18px;
   padding-bottom: 36px;
@@ -773,6 +908,13 @@ li::marker {
   }
 }
 
+/* Game pages without a video: the screenshots fill the width on wide screens */
+@media (min-width: 800px) {
+  .gallery .shots {
+    grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+  }
+}
+
 /* Feature list (Tumble Jar: the merge balls 2, 4, 8 … are the markers) */
 ul.features {
   list-style: none;
@@ -795,6 +937,26 @@ ul.features .art {
   width: 36px;
   height: 36px;
   object-fit: contain;
+}
+/* Games without marker art: a tick in the colour of the game's world */
+ul.features .tick {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--world);
+}
+ul.features .tick::before {
+  content: '';
+  width: 7px;
+  height: 13px;
+  margin-top: -3px;
+  border: solid #fff;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
 }
 ul.features strong {
   display: block;
@@ -1078,7 +1240,12 @@ th {
   .band.w-rl .band-in {
     padding-bottom: 100px;
   }
-  .band.w-bw .band-in {
+  .band.w-bw .band-in,
+  .band.w-df .band-in,
+  .band.w-lc .band-in {
+    padding-bottom: 108px;
+  }
+  .band.w-tg .band-in {
     padding-bottom: 100px;
   }
   .band-icon {

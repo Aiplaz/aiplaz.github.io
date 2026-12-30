@@ -10,6 +10,10 @@
   var MAIL = '<a href="mailto:support.aiplaz@gmail.com">support.aiplaz@gmail.com</a>';
   var T = {
     en: {
+      'badge.both': 'Free on the App Store and Google Play', 'badge.soonios': 'Coming soon to iPhone',
+      'home.df': 'Hold for day, let go for night! Flip the sky, send the animals to sleep and bring your fox safely to the gate. How few flips do you need?',
+      'home.tg': 'A grumpy giant throws stones at your goat. Jump away at the last moment, climb the stones he threw and see how high you get before the sea catches you!',
+      'home.lc': 'One tiny box, three lids: clack, clack, clack, poof! Fill the boxes, keep your shelves free and beat your best run. New goals and a gift every day.',
       'title.home': 'Aiplaz · Small mobile games', 'title.game': 'Tumble Jar · Merge the balls, keep the water down', 'title.test': 'Join the test · Tumble Jar',
       'nav.support': 'Support', 'nav.privacy': 'Privacy', 'ft.privacy': 'Privacy policy', 'ft.delete': 'Delete your data', 'ft.made': 'Tumble Jar is made by', 'ft.contact': 'Contact:',
       'badge.testing': 'In testing on Google Play', 'btn.join': 'Join the test', 'btn.about': 'About the game', 'badge.live': 'Free on Google Play', 'btn.play': 'Get it on Google Play',
@@ -45,6 +49,10 @@
       't.small': 'Tumble Jar collects anonymous statistics and crash reports, which you can turn off in Settings. See the <a href="privacy">privacy policy</a>.'
     },
     ro: {
+      'badge.both': 'Gratuit pe App Store și Google Play', 'badge.soonios': 'În curând pe iPhone',
+      'home.df': 'Ține apăsat pentru zi, lasă pentru noapte! Schimbă cerul, culcă animalele și du vulpea la poartă. Din câte schimbări reușești?',
+      'home.tg': 'Un uriaș morocănos aruncă pietre în capra ta. Sari în ultima clipă, urcă pe pietrele lui și vezi cât de sus ajungi înainte să te prindă marea!',
+      'home.lc': 'O cutiuță, trei capace: clac, clac, clac, puf! Umple cutiile, ține rafturile libere și bate-ți recordul. Obiective noi și un cadou în fiecare zi.',
       'title.home': 'Aiplaz · Jocuri mici pentru mobil', 'title.game': 'Tumble Jar · Unește bilele, ține apa jos', 'title.test': 'Intră în test · Tumble Jar',
       'nav.support': 'Asistență', 'nav.privacy': 'Confidențialitate', 'ft.privacy': 'Politica de confidențialitate', 'ft.delete': 'Șterge-ți datele', 'ft.made': 'Tumble Jar e făcut de', 'ft.contact': 'Contact:',
       'badge.testing': 'În testare pe Google Play', 'btn.join': 'Intră în test', 'btn.about': 'Despre joc', 'badge.live': 'Gratuit pe Google Play', 'btn.play': 'Descarcă de pe Google Play',
@@ -80,6 +88,10 @@
       't.small': 'Tumble Jar colectează statistici anonime și rapoarte de erori, pe care le poți opri din Setări. Vezi <a href="privacy-ro">politica de confidențialitate</a>.'
     },
     de: {
+      'badge.both': 'Kostenlos im App Store und bei Google Play', 'badge.soonios': 'Bald fürs iPhone',
+      'home.df': 'Halten für den Tag, loslassen für die Nacht! Lass die Tiere einschlafen und bring deinen Fuchs sicher zum Tor. Mit wie wenigen Wechseln schaffst du es?',
+      'home.tg': 'Ein mürrischer Riese wirft Steine nach deiner Ziege. Spring im letzten Moment weg, klettere auf seine Steine und komm so hoch du kannst, bevor das Meer dich holt!',
+      'home.lc': 'Eine winzige Kiste, drei Deckel: klack, klack, klack, puff! Füll die Kisten, halte die Regale frei und schlag deinen Rekord. Jeden Tag neue Ziele.',
       'title.home': 'Aiplaz · Kleine Handyspiele', 'title.game': 'Tumble Jar · Verbinde die Kugeln, halt das Wasser unten', 'title.test': 'Mach beim Test mit · Tumble Jar',
       'nav.support': 'Hilfe', 'nav.privacy': 'Datenschutz', 'ft.privacy': 'Datenschutzerklärung', 'ft.delete': 'Daten löschen', 'ft.made': 'Tumble Jar ist von', 'ft.contact': 'Kontakt:',
       'badge.testing': 'Im Test auf Google Play', 'btn.join': 'Beim Test mitmachen', 'btn.about': 'Über das Spiel', 'badge.live': 'Kostenlos bei Google Play', 'btn.play': 'Jetzt bei Google Play',
@@ -115,6 +127,10 @@
       't.small': 'Tumble Jar sammelt anonyme Statistiken und Absturzberichte, die du in den Einstellungen ausschalten kannst. Siehe <a href="privacy">Datenschutzerklärung</a> (Englisch).'
     },
     es: {
+      'badge.both': 'Gratis en el App Store y Google Play', 'badge.soonios': 'Próximamente en iPhone',
+      'home.df': '¡Mantén para el día, suelta para la noche! Cambia el cielo, duerme a los animales y lleva a tu zorro a la puerta. ¿Con cuántos cambios lo consigues?',
+      'home.tg': 'Un gigante gruñón lanza piedras a tu cabra. Salta en el último momento, sube por sus piedras y descubre hasta dónde llegas antes de que te atrape el mar.',
+      'home.lc': 'Una cajita, tres tapas: clac, clac, clac, ¡puf! Llena las cajas, deja libres los estantes y supera tu récord. Metas nuevas y un regalo cada día.',
       'title.home': 'Aiplaz · Juegos pequeños para móvil', 'title.game': 'Tumble Jar · Une las bolas, mantén el agua a raya', 'title.test': 'Únete a la prueba · Tumble Jar',
       'nav.support': 'Ayuda', 'nav.privacy': 'Privacidad', 'ft.privacy': 'Política de privacidad', 'ft.delete': 'Eliminar tus datos', 'ft.made': 'Tumble Jar es de', 'ft.contact': 'Contacto:',
       'badge.testing': 'En pruebas en Google Play', 'btn.join': 'Únete a la prueba', 'btn.about': 'Sobre el juego', 'badge.live': 'Gratis en Google Play', 'btn.play': 'Disponible en Google Play',
@@ -150,6 +166,10 @@
       't.small': 'Tumble Jar recoge estadísticas anónimas e informes de errores, que puedes desactivar en Ajustes. Consulta la <a href="privacy">política de privacidad</a> (en inglés).'
     },
     fr: {
+      'badge.both': 'Gratuit sur l’App Store et Google Play', 'badge.soonios': 'Bientôt sur iPhone',
+      'home.df': 'Appuie pour le jour, lâche pour la nuit ! Change le ciel, endors les animaux et mène ton renard au portail. Combien de bascules te faut-il ?',
+      'home.tg': 'Un géant grognon lance des pierres sur ta chèvre. Saute au dernier moment, grimpe sur ses pierres et monte le plus haut possible avant que la mer t’attrape !',
+      'home.lc': 'Une mini-boîte, trois couvercles : clac, clac, clac, pouf ! Remplis les boîtes, libère les étagères et bats ton record. Un cadeau t\'attend chaque jour.',
       'title.home': 'Aiplaz · Petits jeux mobiles', 'title.game': 'Tumble Jar · Fusionne les billes, garde l’eau basse', 'title.test': 'Rejoins le test · Tumble Jar',
       'nav.support': 'Aide', 'nav.privacy': 'Confidentialité', 'ft.privacy': 'Politique de confidentialité', 'ft.delete': 'Supprimer tes données', 'ft.made': 'Tumble Jar est créé par', 'ft.contact': 'Contact :',
       'badge.testing': 'En test sur Google Play', 'btn.join': 'Rejoindre le test', 'btn.about': 'À propos du jeu', 'badge.live': 'Gratuit sur Google Play', 'btn.play': 'Disponible sur Google Play',
@@ -185,6 +205,10 @@
       't.small': 'Tumble Jar collecte des statistiques anonymes et des rapports de plantage, que tu peux désactiver dans les Réglages. Voir la <a href="privacy">politique de confidentialité</a> (en anglais).'
     },
     it: {
+      'badge.both': 'Gratis su App Store e Google Play', 'badge.soonios': 'Presto su iPhone',
+      'home.df': 'Tieni premuto per il giorno, lascia per la notte! Cambia il cielo, addormenta gli animali e porta la volpe al cancello. Quanti cambi ti servono?',
+      'home.tg': 'Un gigante brontolone lancia pietre alla tua capra. Salta all’ultimo momento, sali sulle sue pietre e scopri quanto in alto arrivi prima che il mare ti prenda!',
+      'home.lc': 'Una scatolina, tre coperchi: clac, clac, clac, puf! Riempi le scatole, tieni liberi i ripiani e batti il tuo record. Obiettivi e regalo ogni giorno.',
       'title.home': 'Aiplaz · Piccoli giochi per smartphone', 'title.game': 'Tumble Jar · Unisci le palline, tieni bassa l’acqua', 'title.test': 'Partecipa al test · Tumble Jar',
       'nav.support': 'Assistenza', 'nav.privacy': 'Privacy', 'ft.privacy': 'Informativa sulla privacy', 'ft.delete': 'Elimina i tuoi dati', 'ft.made': 'Tumble Jar è fatto da', 'ft.contact': 'Contatti:',
       'badge.testing': 'In test su Google Play', 'btn.join': 'Partecipa al test', 'btn.about': 'Il gioco', 'badge.live': 'Gratis su Google Play', 'btn.play': 'Disponibile su Google Play',
@@ -220,6 +244,10 @@
       't.small': 'Tumble Jar raccoglie statistiche anonime e rapporti sugli arresti anomali, che puoi disattivare nelle Impostazioni. Vedi l’<a href="privacy">informativa sulla privacy</a> (in inglese).'
     },
     'pt-BR': {
+      'badge.both': 'Grátis na App Store e no Google Play', 'badge.soonios': 'Em breve no iPhone',
+      'home.df': 'Segure para o dia, solte para a noite! Troque o céu, ponha os animais para dormir e leve a raposa até o portão. Com quantas trocas você consegue?',
+      'home.tg': 'Um gigante ranzinza joga pedras na sua cabra. Pule no último instante, suba nas pedras que ele jogou e veja até onde você chega antes que o mar te pegue!',
+      'home.lc': 'Uma caixinha, três tampas: clac, clac, clac, puf! Encha as caixas, deixe as prateleiras livres e bata seu recorde. Metas novas e um presente todo dia.',
       'title.home': 'Aiplaz · Jogos pequenos para celular', 'title.game': 'Tumble Jar · Junte as bolas, mantenha a água baixa', 'title.test': 'Participe do teste · Tumble Jar',
       'nav.support': 'Suporte', 'nav.privacy': 'Privacidade', 'ft.privacy': 'Política de privacidade', 'ft.delete': 'Excluir seus dados', 'ft.made': 'Tumble Jar é feito pela', 'ft.contact': 'Contato:',
       'badge.testing': 'Em teste no Google Play', 'btn.join': 'Participar do teste', 'btn.about': 'Sobre o jogo', 'badge.live': 'Grátis no Google Play', 'btn.play': 'Disponível no Google Play',
@@ -255,6 +283,10 @@
       't.small': 'O Tumble Jar coleta estatísticas anônimas e relatórios de erros, que você pode desligar nas Configurações. Veja a <a href="privacy">política de privacidade</a> (em inglês).'
     },
     ru: {
+      'badge.both': 'Бесплатно в App Store и Google Play', 'badge.soonios': 'Скоро на iPhone',
+      'home.df': 'Держи палец: день. Отпусти: ночь! Меняй небо, укладывай зверей спать и доведи лиса до ворот. За сколько смен ты справишься?',
+      'home.tg': 'Ворчливый великан бросает камни в твою козу. Отпрыгни в последний миг, взберись по его камням и узнай, как высоко ты поднимешься, пока не догнало море!',
+      'home.lc': 'Одна крошечная коробка, три крышки: клац, клац, клац, пуф! Заполняй коробки, береги место на полках и бей свой рекорд. Каждый день новые цели и подарок.',
       'title.home': 'Aiplaz · Небольшие мобильные игры', 'title.game': 'Tumble Jar · Соединяй шарики, не дай воде подняться', 'title.test': 'Присоединяйся к тесту · Tumble Jar',
       'nav.support': 'Поддержка', 'nav.privacy': 'Конфиденциальность', 'ft.privacy': 'Политика конфиденциальности', 'ft.delete': 'Удалить данные', 'ft.made': 'Tumble Jar делает', 'ft.contact': 'Контакт:',
       'badge.testing': 'Тестируется в Google Play', 'btn.join': 'Участвовать в тесте', 'btn.about': 'Об игре', 'badge.live': 'Бесплатно в Google Play', 'btn.play': 'Доступно в Google Play',
@@ -290,6 +322,10 @@
       't.small': 'Tumble Jar собирает анонимную статистику и отчёты о сбоях, их можно отключить в Настройках. См. <a href="privacy">политику конфиденциальности</a> (на английском).'
     },
     uk: {
+      'badge.both': 'Безкоштовно в App Store і Google Play', 'badge.soonios': 'Незабаром на iPhone',
+      'home.df': 'Тримай палець: день. Відпусти: ніч! Змінюй небо, вкладай звірів спати й доведи лиса до воріт. За скільки змін ти впораєшся?',
+      'home.tg': 'Буркотливий велетень кидає каміння у твою козу. Відстрибни останньої миті, видерися на його каміння й дізнайся, як високо ти дістанешся, доки не наздогнало море!',
+      'home.lc': 'Одна крихітна коробка, три кришки: клац, клац, клац, пуф! Заповнюй коробки, бережи місце на полицях і бий свій рекорд. Щодня нові цілі та подарунок.',
       'title.home': 'Aiplaz · Невеликі мобільні ігри', 'title.game': 'Tumble Jar · З’єднуй кульки, не дай воді піднятися', 'title.test': 'Долучайся до тесту · Tumble Jar',
       'nav.support': 'Підтримка', 'nav.privacy': 'Конфіденційність', 'ft.privacy': 'Політика конфіденційності', 'ft.delete': 'Видалити дані', 'ft.made': 'Tumble Jar створює', 'ft.contact': 'Контакт:',
       'badge.testing': 'Тестується в Google Play', 'btn.join': 'Долучитися до тесту', 'btn.about': 'Про гру', 'badge.live': 'Безкоштовно в Google Play', 'btn.play': 'Завантажте з Google Play',
@@ -325,6 +361,10 @@
       't.small': 'Tumble Jar збирає анонімну статистику та звіти про збої, їх можна вимкнути в Налаштуваннях. Див. <a href="privacy">політику конфіденційності</a> (англійською).'
     },
     tr: {
+      'badge.both': 'App Store ve Google Play’de ücretsiz', 'badge.soonios': 'Yakında iPhone’da',
+      'home.df': 'Gündüz için basılı tut, gece için bırak! Gökyüzünü değiştir, hayvanları uyut ve tilkini kapıya ulaştır. Kaç geçişte başarabilirsin?',
+      'home.tg': 'Huysuz bir dev keçine taş atıyor. Son anda zıpla, attığı taşlara tırman ve deniz seni yakalamadan ne kadar yükseğe çıkabildiğini gör!',
+      'home.lc': 'Minik bir kutu, üç kapak: klak, klak, klak, puf! Kutuları doldur, raflarda yer aç ve rekorunu kır. Her gün yeni hedefler ve bir hediye seni bekliyor.',
       'title.home': 'Aiplaz · Küçük mobil oyunlar', 'title.game': 'Tumble Jar · Topları birleştir, suyu aşağıda tut', 'title.test': 'Teste katıl · Tumble Jar',
       'nav.support': 'Destek', 'nav.privacy': 'Gizlilik', 'ft.privacy': 'Gizlilik politikası', 'ft.delete': 'Verilerini sil', 'ft.made': 'Tumble Jar’ı yapan:', 'ft.contact': 'İletişim:',
       'badge.testing': 'Google Play’de testte', 'btn.join': 'Teste katıl', 'btn.about': 'Oyun hakkında', 'badge.live': 'Google Play’de ücretsiz', 'btn.play': 'Google Play’den indir',
@@ -360,6 +400,10 @@
       't.small': 'Tumble Jar anonim istatistikler ve çökme raporları toplar; bunları Ayarlar’dan kapatabilirsin. <a href="privacy">Gizlilik politikasına</a> bak (İngilizce).'
     },
     ja: {
+      'badge.both': 'App Store と Google Play で無料', 'badge.soonios': 'iPhone 版は近日公開',
+      'home.df': '長押しで昼、はなすと夜!空を切りかえて動物たちを眠らせ、キツネをゲートまで届けよう。何回の切りかえでクリアできる?',
+      'home.tg': 'ふきげんな巨人が、あなたのヤギに石を投げてくる!ギリギリでよけて、落ちた石にのぼろう。海に追いつかれるまで、どこまで高く行けるかな?',
+      'home.lc': '小さな箱ひとつで、ふたが3つ。パタン、パタン、パタン、ポン！箱をいっぱいにして棚を空け、自己ベストを更新しよう。毎日新しい目標とギフトが届きます。',
       'title.home': 'Aiplaz · 小さなモバイルゲーム', 'title.game': 'Tumble Jar · ボールを合体、水位をおさえよう', 'title.test': 'テストに参加 · Tumble Jar',
       'nav.support': 'サポート', 'nav.privacy': 'プライバシー', 'ft.privacy': 'プライバシーポリシー', 'ft.delete': 'データの削除', 'ft.made': 'Tumble Jar の制作:', 'ft.contact': 'お問い合わせ:',
       'badge.testing': 'Google Play でテスト中', 'btn.join': 'テストに参加', 'btn.about': 'ゲームについて', 'badge.live': 'Google Play で無料', 'btn.play': 'Google Play で手に入れよう',
@@ -395,6 +439,10 @@
       't.small': 'Tumble Jar は匿名の統計とクラッシュレポートを収集します。設定でオフにできます。<a href="privacy">プライバシーポリシー</a>(英語)をご覧ください。'
     },
     ko: {
+      'badge.both': 'App Store와 Google Play에서 무료', 'badge.soonios': 'iPhone 출시 예정',
+      'home.df': '누르면 낮, 떼면 밤! 하늘을 바꿔 동물들을 재우고 여우를 문까지 데려다주세요. 몇 번의 전환으로 성공할 수 있을까요?',
+      'home.tg': '심술궂은 거인이 염소에게 돌을 던져요. 마지막 순간에 피하고, 그 돌을 밟고 올라가세요. 바다에 잡히기 전에 얼마나 높이 갈 수 있을까요?',
+      'home.lc': '작은 상자 하나에 뚜껑 세 개가 탁, 탁, 탁, 펑! 상자를 채우고 선반을 비워 최고 기록을 깨 보세요. 매일 새로운 목표와 선물이 기다립니다.',
       'title.home': 'Aiplaz · 작은 모바일 게임', 'title.game': 'Tumble Jar · 공을 합치고, 물을 막아요', 'title.test': '테스트 참여 · Tumble Jar',
       'nav.support': '지원', 'nav.privacy': '개인정보', 'ft.privacy': '개인정보처리방침', 'ft.delete': '데이터 삭제', 'ft.made': 'Tumble Jar 제작:', 'ft.contact': '문의:',
       'badge.testing': 'Google Play에서 테스트 중', 'btn.join': '테스트 참여', 'btn.about': '게임 소개', 'badge.live': 'Google Play에서 무료', 'btn.play': 'Google Play에서 다운로드',
@@ -430,6 +478,10 @@
       't.small': 'Tumble Jar는 익명 통계와 오류 보고서를 수집하며, 설정에서 끌 수 있어요. <a href="privacy">개인정보처리방침</a>(영어)을 확인하세요.'
     },
     'zh-Hans': {
+      'badge.both': 'App Store 和 Google Play 免费下载', 'badge.soonios': '即将登陆 iPhone',
+      'home.df': '按住是白天，松开是黑夜！切换天空，让动物们睡着，把小狐狸安全送到大门。你最少需要切换几次？',
+      'home.tg': '坏脾气的巨人朝你的山羊扔石头。最后一刻闪开,踩着他扔下的石头往上爬,看看在被海水追上之前你能爬多高!',
+      'home.lc': '一个小小的盒子，三个盖子：啪，啪，啪，砰！装满盒子，空出架子，刷新你的最高分。每天都有新目标和一份礼物等着你。',
       'title.home': 'Aiplaz · 小巧的手机游戏', 'title.game': 'Tumble Jar · 合成小球，压住水位', 'title.test': '参加测试 · Tumble Jar',
       'nav.support': '支持', 'nav.privacy': '隐私', 'ft.privacy': '隐私政策', 'ft.delete': '删除你的数据', 'ft.made': 'Tumble Jar 出品方：', 'ft.contact': '联系：',
       'badge.testing': '正在 Google Play 测试', 'btn.join': '参加测试', 'btn.about': '关于游戏', 'badge.live': 'Google Play 免费下载', 'btn.play': '前往 Google Play 下载',
